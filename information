@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3Zero Club Project HAPIT</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom style to enforce Times New Roman and the color scheme -->
+    <style>
+        /* Setting Times New Roman as the primary font for the document */
+        body {
+            font-family: "Times New Roman", Times, serif;
+        }
+        /* Custom colors */
+        .bg-primary {
+            background-color: #3EA99F; /* Teal/Aqua background */
+        }
+        .text-secondary {
+            color: #0D2E5C; /* Deep Navy Blue text */
+        }
+    </style>
+</head>
+<body class="bg-primary text-secondary min-h-screen p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white/95 shadow-2xl rounded-xl p-6 md:p-10 lg:p-12">
+        
+        <!-- Header Section -->
+        <header class="mb-8 border-b-2 border-secondary pb-4">
+            <h1 class="text-3xl sm:text-4xl font-bold mb-2 leading-tight text-center">
+                What is 3Zero Club-BCNHS' Project HAPIT?
+            </h1>
+        </header>
+
+        <!-- Main Content Section -->
+        <div class="space-y-6 text-base sm:text-lg leading-relaxed">
+            
+            <p>
+                The 3ZERO Club, inspired by Nobel Peace Laureate Professor Muhammad Yunus’s vision, strives to help build a world shaped by three core goals: zero net carbon emissions, zero wealth concentration to end poverty, and zero unemployment through the promotion of entrepreneurship. To support this mission, a global network of youth-led 3ZERO Clubs is being formed, each consisting of five self-organized members who select their own initiatives that contribute to creating a three-zero world. These Clubs become stronger and more influential by connecting with one another, forming a collective system that accelerates progress toward achieving the three-zero vision.
+            </p>
+
+            <p>
+                Aligned with this mission, the 3ZERO Club – BCNHS Chapter, established in 2024 by five team members—Mikiesha Angelica De Ocampo, Jamela Ferl Anida, Aerith Gale, Kienzyl Faith Juarada, and Kathleen Rose De Leon—developed Project HAPIT (Heritage Awareness Program through Immersive Tours). This project introduces a heritage walk business that guides students and history enthusiasts through culturally significant neighborhoods, highlighting important landmarks, local traditions, and community stories.
+            </p>
+
+            <p>
+                Project HAPIT responds to the growing issues of cultural erosion, declining knowledge of local history, and the neglect of heritage sites. Through immersive, educational tours, it reconnects people with their cultural roots, preserves traditions, and strengthens community identity amid rapid social and environmental changes. By actively engaging participants with both tangible and intangible heritage, the project ensures that valuable cultural knowledge is protected and passed on to future generations.
+            </p>
+
+            <p>
+                The initiative also strongly supports Sustainable Development Goal (SDG) 11, which aims to make cities inclusive, safe, resilient, and sustainable. Heritage walks promote zero carbon emissions by encouraging walking instead of motorized transport, reducing the environmental impact of tourism. They help address zero wealth concentration by supporting local artisans, guides, and small businesses, ensuring that tourism benefits are shared within the community. Additionally, the project contributes to zero unemployment by creating opportunities for local entrepreneurship, enabling community members to work as guides, cultural educators, and small business owners who showcase and preserve their heritage.
+            </p>
+
+            <p class="font-semibold pt-4 italic">
+                Through Project HAPIT, the 3ZERO Club – BCNHS Chapter demonstrates how young people can meaningfully contribute to the three-zero world, using creativity, initiative, and deep respect for cultural heritage.
+            </p>
+
+        </div>
+        
+    </div>
+
+</body>
+</html>
